@@ -1,0 +1,10 @@
+{
+ "batches": [
+  {
+   "id": "batch-001",
+   "title": "第一批 · 地勤基础句",
+   "date": "2026-12-02",
+   "path": "batches/batch-001.json"
+  }
+ ]
+}
