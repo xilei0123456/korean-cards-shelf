@@ -1,10 +1,16 @@
 {
  "batches": [
   {
-   "id": "batch-002",
+   "id": "batch-003",
+   "title": "第三批 · 易思达实操句",
+   "date": "2026-12-06",
+   "path": "batches/batch-003.json"
+  },
+  {
+   "id": "batch-002-rev",
    "title": "第二批 · 特殊旅客服务",
    "date": "2026-12-06",
-   "path": "batches/batch-002.json"
+   "path": "batches/batch-002-rev.json"
   },
   {
    "id": "batch-001",
