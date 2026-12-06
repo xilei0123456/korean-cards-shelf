@@ -1,6 +1,12 @@
 {
  "batches": [
   {
+   "id": "batch-002",
+   "title": "第二批 · 特殊旅客服务",
+   "date": "2026-12-06",
+   "path": "batches/batch-002.json"
+  },
+  {
    "id": "batch-001",
    "title": "第一批 · 地勤基础句",
    "date": "2026-12-02",
