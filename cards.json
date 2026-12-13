@@ -1,6 +1,12 @@
 {
  "batches": [
   {
+   "id": "batch-004",
+   "title": "第四批 · 行李破损与丢失",
+   "date": "2026-12-13",
+   "path": "batches/batch-004.json"
+  },
+  {
    "id": "batch-003",
    "title": "第三批 · 易思达实操句",
    "date": "2026-12-06",
