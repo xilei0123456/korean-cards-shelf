@@ -1,6 +1,12 @@
 {
  "batches": [
   {
+   "id": "batch-005",
+   "title": "第五批 · 与乘务长/机组交流",
+   "date": "2026-12-20",
+   "path": "batches/batch-005.json"
+  },
+  {
    "id": "batch-004",
    "title": "第四批 · 行李破损与丢失",
    "date": "2026-12-13",
@@ -8,7 +14,7 @@
   },
   {
    "id": "batch-003",
-   "title": "第三批 · 易思达实操句",
+   "title": "第三批 · 地勤实操句",
    "date": "2026-12-06",
    "path": "batches/batch-003.json"
   },
