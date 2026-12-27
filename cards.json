@@ -1,6 +1,12 @@
 {
  "batches": [
   {
+   "id": "batch-006",
+   "title": "第六批 · 证件与登机牌核对",
+   "date": "2026-12-27",
+   "path": "batches/batch-006.json"
+  },
+  {
    "id": "batch-005",
    "title": "第五批 · 与乘务长/机组交流",
    "date": "2026-12-20",
